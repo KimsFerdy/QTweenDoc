@@ -28,4 +28,4 @@ Tween Widget Opacity(Target, To: 1.0, Duration: 0.3, Ease: EaseOutQuad)
 
 ## Videos
 
-The full "how to use" series lives on [the channel link goes here]. Five videos: your first tween, animating UMG without a Widget Animation track, gameplay juice (Shake/Punch/Pop), a Unity-dev's guide comparing this to DOTween/LeanTween, and a full mobile HUD build in one sitting.
+The full "how to use" series lives on [www.youtube.com/@kimscode](https://www.youtube.com/@kimscode). Five videos: your first tween, animating UMG without a Widget Animation track, gameplay juice (Shake/Punch/Pop), a Unity-dev's guide comparing this to DOTween/LeanTween, and a full mobile HUD build in one sitting.
