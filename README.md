@@ -1,31 +1,49 @@
 # QuickTween
 
-*A lightweight, code-driven tweening library for Unreal Engine 5 - inspired by Unity's LeanTween. One node, one working animation, zero `Tick` events, zero Widget Animation tracks.*
+**One node, one working animation. Tween widgets, actors, components, materials and plain values from Blueprint, with no Timeline assets and no Tick.**
 
-![Hero GIF placeholder](images/hero.gif)
+![QuickTween](docs-assets/hero.gif)
 
----
+Animating something small in Unreal usually means a Timeline asset, a curve, and a Tick or Update event to wire it in. Do that fifty times and your Blueprints are mostly animation plumbing.
 
-## What this is
+QuickTween is 66 nodes that each do one animation in one node. Fade a widget, slide a door, shake the camera target, roll up a score, flicker a light. You pick a node, set where it goes and how long it takes, and it runs.
 
-Drop a node, wire `Value` into whatever you want, hit play. That's the whole workflow - for UMG widgets, Actors, and standalone values alike. No Timeline assets, no manual Tick logic to maintain, no Sequencer dependency.
+## What You Can Animate
 
-```
-Tween Widget Opacity(Target, To: 1.0, Duration: 0.3, Ease: EaseOutQuad)
-```
+| Page | What's on it |
+| --- | --- |
+| [Values](nodes/values.md) | Float, Integer, Vector, Vector 2D, Color, Rotator, Transform, Bezier curves |
+| [Wave, Random & Flicker](nodes/wave-random-flicker.md) | Stock-price wanders, plain noise, broken-light flicker |
+| [Actors](nodes/actors.md) | Location, rotation, scale, location + rotation together |
+| [Components](nodes/components.md) | The same, for a weapon mesh or turret barrel on an actor |
+| [Widgets](nodes/widgets.md) | Position, rotation, scale, opacity |
+| [Paths](nodes/paths.md) | Bezier arcs, splines, orbits, spirals, magnet pulls, bounces |
+| [Effects](nodes/effects.md) | Shake, Punch, Pop, Pulse |
+| [Text & Card Effects](nodes/ui-effects.md) | Typewriter text, number counter, card flip |
+| [Materials](nodes/materials.md) | Scalar and vector material parameters |
+| [Control](nodes/control.md) | Stop, pause, resume, check progress |
 
-25 nodes across four tiers - core value tweens, Actor/Widget shortcuts, effect presets (Shake, Pop, Pulse, Punch, Typewriter, Counter), and control utilities (Stop/Pause/Resume) - all built on one pooled, zero-per-tween-`Tick` subsystem.
+Full list: [All Nodes](reference/all-nodes.md).
 
-## Where to look
+## How It Works
 
-| Doc                   | What's in it                                                                                                                                        |
-| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [README](../README.md) | The living design doc - philosophy, full node anatomy, easing list, architecture, release waves. Start here for*why* things work the way they do. |
+* **One node, one animation.** No setup, no tween object to create first.
+* **Every node has the same pins.** To, Duration, Ease, Delay. Learn one node and you know all of them.
+* **30 eases built in.** Pick from a dropdown, no curve assets.
+* **Safe by default.** If the actor or widget gets destroyed, its tween stops quietly. No errors, no crashes.
+* **Fast.** Every tween runs from one central tick with pooled memory. A tween is a small struct, not an object.
+* **Blueprint and C++.** Every node has a C++ example in these docs.
 
-## Gallery
+## Where to Start
 
-![1784650364878](image/README/1784650364878.png)
+New here? [Installation](getting-started/installation.md), then [Your First Tween](getting-started/first-tween.md). Two minutes.
 
-## Videos
+Then read [Core Concepts](getting-started/core-concepts.md). It's short, and it explains the one thing everyone gets wrong: the unnamed exec pin.
 
-The full "how to use" series lives on [www.youtube.com/@kimscode](https://www.youtube.com/@kimscode). Five videos: your first tween, animating UMG without a Widget Animation track, gameplay juice (Shake/Punch/Pop), a Unity-dev's guide comparing this to DOTween/LeanTween, and a full mobile HUD build in one sitting.
+## Supported Engines
+
+Unreal Engine 5.2 and up. Windows, Mac, Linux, Android and iOS.
+
+## Support
+
+Questions or bugs: [GitHub issues](https://github.com/KimsFerdy/QTweenDoc/issues). Video tutorials: [youtube.com/@kimscode](https://www.youtube.com/@kimscode).
