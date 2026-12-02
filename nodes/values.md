@@ -10,6 +10,8 @@ Value nodes don't touch anything themselves. Wire **On Update**'s Value into wha
 
 ### Tween Float To
 
+![Tween Float To node](../docs-assets/nodes/tween-float-to.png)
+
 Generic From/To float interpolation with the full Duration/Ease/Loop contract, no target required.
 
 **Good for:** a loading-bar fill, a camera FOV pull, a fade multiplier you feed into your own material.
@@ -52,6 +54,8 @@ void AMyActor::StartFloatTween()
 </details>
 
 ### Tween Integer To
+
+![Tween Integer To node](../docs-assets/nodes/tween-integer-to.png)
 
 Same as Float To but stays a real integer the whole way through, not a float you round yourself.
 
@@ -96,6 +100,8 @@ void AMyActor::StartIntTween()
 
 ### Tween Vector To
 
+![Tween Vector To node](../docs-assets/nodes/tween-vector-to.png)
+
 Generic 3D vector interpolation, detached from any actor.
 
 **Good for:** a spline offset, a light's world position, a procedural mesh parameter.
@@ -138,6 +144,8 @@ void AMyActor::StartVectorTween()
 </details>
 
 ### Tween Vector2D To
+
+![Tween Vector2D To node](../docs-assets/nodes/tween-vector2d-to.png)
 
 Generic 2D vector interpolation.
 
@@ -182,6 +190,8 @@ void AMyActor::StartVector2DTween()
 
 ### Tween Linear Color To
 
+![Tween Linear Color To node](../docs-assets/nodes/tween-linear-color-to.png)
+
 Generic color interpolation.
 
 **Good for:** a light color shift, a post-process tint, any color value not already covered by a dedicated widget/material node.
@@ -225,6 +235,8 @@ void AMyActor::StartColorTween()
 
 ### Tween Rotator To
 
+![Tween Rotator To node](../docs-assets/nodes/tween-rotator-to.png)
+
 Generic rotator interpolation, shortest-path.
 
 **Good for:** a camera look-at blend, a turret aiming rotation, anything rotating that isn't an actor's own root transform.
@@ -267,6 +279,8 @@ void AMyActor::StartRotatorTween()
 </details>
 
 ### Tween Transform To
+
+![Tween Transform To node](../docs-assets/nodes/tween-transform-to.png)
 
 Full loc/rot/scale blend in one call.
 
@@ -317,6 +331,8 @@ void AMyActor::StartTransformTween()
 
 ### Tween Vector Bezier To
 
+![Tween Vector Bezier To node](../docs-assets/nodes/tween-vector-bezier-to.png)
+
 Value-tier cubic-Bezier curve between two Vectors via two control-point offsets - no target, just the raw curved value.
 
 **Good for:** a curved camera dolly path, a procedural VFX trail, feeding a spline-less arc into a Niagara parameter.
@@ -360,6 +376,8 @@ void AMyActor::StartVectorBezierTween()
 </details>
 
 ### Tween Vector2D Bezier To
+
+![Tween Vector2D Bezier To node](../docs-assets/nodes/tween-vector2d-bezier-to.png)
 
 Same curve, 2D.
 

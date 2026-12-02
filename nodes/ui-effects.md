@@ -8,6 +8,8 @@
 
 ### Typewriter Text
 
+![Typewriter Text node](../docs-assets/nodes/typewriter-text.png)
+
 Reveals FText character by character at a CharsPerSecond rate, with an OnCharacter event per letter.
 
 **Good for:** dialogue boxes, visual-novel text, a terminal/hacking-minigame text reveal.
@@ -49,6 +51,8 @@ Action->Activate();
 ![Counter](../docs-assets/counter.gif)
 
 ### Counter
+
+![Counter node](../docs-assets/nodes/counter.png)
 
 Animates a TextBlock's displayed integer from From to To with optional Prefix/Suffix.
 
@@ -93,6 +97,8 @@ Action->Activate();
 ![Card Flip](../docs-assets/card-flip.gif)
 
 ### Card Flip Widget
+
+![Card Flip Widget node](../docs-assets/nodes/card-flip-widget.png)
 
 Flips a widget around its horizontal or vertical axis via RenderScale, with an OnMidpoint event to swap content and an optional MinScaleAtMidpoint for a full edge-on flatten.
 

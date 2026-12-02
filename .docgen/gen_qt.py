@@ -132,6 +132,21 @@ def outputs(t):
     return out + '\n'
 
 
+def node_slug(name):
+    return re.sub(r'[^a-z0-9]+', '-', name.lower().replace('&', 'and')).strip('-')
+
+
+MISSING_NODE_IMAGES = []
+
+
+def node_image(slug, name, page_title):
+    f = 'nodes/' + node_slug(name) + '.png'
+    if os.path.exists(os.path.join(OUT, 'docs-assets', f)):
+        return ['![{} node]({})'.format(name, rel(slug, 'docs-assets/' + f)), '']
+    MISSING_NODE_IMAGES.append((f, page_title, 'CreatorToolkit capture of the **{}** node (advanced pins expanded)'.format(name)))
+    return []
+
+
 def rel(slug, target):
     return '../' * slug.count('/') + target
 
@@ -149,7 +164,7 @@ def node_section(slug, name):
                     'build': base['build']}
     if not info:
         print('NO NODELIST:', name, file=sys.stderr)
-    o = ['### ' + name, '']
+    o = ['### ' + name, ''] + node_image(slug, name, PAGES[slug]['title'])
     if info.get('desc'):
         o += [info['desc'], '']
     if info.get('build'):
@@ -194,7 +209,11 @@ def render(p):
     for g in p.get('gifs', [])[1:]:
         o += ['![{}]({})'.format(g[2] if len(g) > 2 else p['title'], rel(slug, 'docs-assets/' + g[0])), '']
     for title, body in p.get('sections', []):
-        body = body.replace('{CONTROL_TABLE}', control_section() if '{CONTROL_TABLE}' in body else '')
+        if '{CONTROL_TABLE}' in body:
+            imgs = []
+            for f in T['UQuickTweenBlueprintLibrary']['funcs']:
+                imgs += node_image(slug, f.get('display') or disp(f['name']), p['title'])
+            body = body.replace('{CONTROL_TABLE}', control_section() + '\n' + '\n'.join(imgs))
         body = body.replace('{EASE_TABLE}', enum_table('ETweenEase', C.EASE_DOCS) if '{EASE_TABLE}' in body else '')
         o += ['## ' + title, '', body.strip(), '']
     for fam in p.get('families', []):
@@ -251,5 +270,8 @@ for s in ['README'] + [x for _, sl in C.SUMMARY for x in sl]:
         if g[0] not in seen:
             seen.add(g[0])
             gif.append('| {} | {} | {} |'.format(g[0], p['title'], g[1]))
+for f, page, what in MISSING_NODE_IMAGES:
+    gif.append('| {} | {} | {} |'.format(f, page, what))
 open(GIF_OUT, 'w', encoding='utf-8', newline='\n').write('\n'.join(gif) + '\n')
+print('missing node images:', [m[0] for m in MISSING_NODE_IMAGES])
 print('pages', len(PAGES), 'nodes', len(NODES), 'covered', len(covered & set(NODES)), 'gifs', len(seen))

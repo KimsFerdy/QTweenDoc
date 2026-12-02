@@ -10,6 +10,8 @@ Animate a weapon mesh, a turret barrel or a camera boom without moving the whole
 
 ### Tween Component Relative Location
 
+![Tween Component Relative Location node](../docs-assets/nodes/tween-component-relative-location.png)
+
 Moves a scene component's relative location (relative to its parent) over Duration with easing, optional sweep.
 
 **Good for:** a weapon mesh recoiling on a first-person character, a turret barrel sliding back after firing, a socket-attached prop animating independently of its owning actor.
@@ -49,6 +51,8 @@ Action->Activate();
 
 ### Tween Component Relative Rotation
 
+![Tween Component Relative Rotation node](../docs-assets/nodes/tween-component-relative-rotation.png)
+
 Rotates a scene component to a target relative FRotator, shortest-path.
 
 **Good for:** a turret barrel aiming independently of its base, a weapon sway/tilt, a camera component leaning into a turn without rotating the whole actor.
@@ -87,6 +91,8 @@ Action->Activate();
 
 ### Tween Component Relative Scale
 
+![Tween Component Relative Scale node](../docs-assets/nodes/tween-component-relative-scale.png)
+
 Scales a scene component to a target relative FVector scale.
 
 **Good for:** a weapon mesh scale-punch on pickup, a component-level "power up" bump, a turret head growing to telegraph a charge attack.
@@ -124,6 +130,8 @@ Action->Activate();
 </details>
 
 ### Tween Component Relative Location & Rotation
+
+![Tween Component Relative Location & Rotation node](../docs-assets/nodes/tween-component-relative-location-and-rotation.png)
 
 The component version of **Tween Actor Location & Rotation**. Same pins, but it animates one component relative to its parent instead of the whole actor.
 

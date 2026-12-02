@@ -17,6 +17,22 @@ These are plain functions, not async nodes, so they run immediately. Most take t
 | **Is Tween Active**(Tween Handle Handle) | Boolean | True while the tween is running or paused. |
 | **Get Tween Progress**(Tween Handle Handle) | Float | How far along it is, 0 to 1. |
 
+![Stop Tween node](../docs-assets/nodes/stop-tween.png)
+
+![Stop All Tweens On Actor node](../docs-assets/nodes/stop-all-tweens-on-actor.png)
+
+![Stop All Tweens On Widget node](../docs-assets/nodes/stop-all-tweens-on-widget.png)
+
+![Stop All Tweens node](../docs-assets/nodes/stop-all-tweens.png)
+
+![Pause Tween node](../docs-assets/nodes/pause-tween.png)
+
+![Resume Tween node](../docs-assets/nodes/resume-tween.png)
+
+![Is Tween Active node](../docs-assets/nodes/is-tween-active.png)
+
+![Get Tween Progress node](../docs-assets/nodes/get-tween-progress.png)
+
 ## Example
 
 Store the Handle from **On Started** in a variable. Later, on a button press, call **Pause Tween** with it, and **Resume Tween** to continue. **Get Tween Progress** tells you how far along it is.

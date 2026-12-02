@@ -10,6 +10,8 @@ Pass a **Dynamic Material Instance** (from Create Dynamic Material Instance) and
 
 ### Tween Material Scalar Parameter
 
+![Tween Material Scalar Parameter node](../docs-assets/nodes/tween-material-scalar-parameter.png)
+
 Tweens a named scalar parameter on a UMaterialInstanceDynamic.
 
 **Good for:** a dissolve effect, an emissive glow pulse, a shader-driven fade that isn't just widget opacity.
@@ -53,6 +55,8 @@ Action->Activate();
 </details>
 
 ### Tween Material Vector Parameter
+
+![Tween Material Vector Parameter node](../docs-assets/nodes/tween-material-vector-parameter.png)
 
 Same, for an FLinearColor parameter.
 

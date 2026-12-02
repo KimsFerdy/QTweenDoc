@@ -10,6 +10,8 @@ These animate the widget's render transform and opacity, so they don't fight the
 
 ### Tween Widget Position
 
+![Tween Widget Position node](../docs-assets/nodes/tween-widget-position.png)
+
 Moves a UMG widget's render translation.
 
 **Good for:** a sliding-in notification panel, a menu item that slides into place, a drag-release snap-back.
@@ -47,6 +49,8 @@ Action->Activate();
 </details>
 
 ### Tween Widget Rotation
+
+![Tween Widget Rotation node](../docs-assets/nodes/tween-widget-rotation.png)
 
 Rotates a widget's render angle.
 
@@ -86,6 +90,8 @@ Action->Activate();
 
 ### Tween Widget Scale
 
+![Tween Widget Scale node](../docs-assets/nodes/tween-widget-scale.png)
+
 Scales a widget's render scale.
 
 **Good for:** a button press-down squash, a hover-grow effect, a modal popping into view.
@@ -123,6 +129,8 @@ Action->Activate();
 </details>
 
 ### Tween Widget Opacity
+
+![Tween Widget Opacity node](../docs-assets/nodes/tween-widget-opacity.png)
 
 Fades a widget's render opacity.
 

@@ -8,6 +8,8 @@
 
 ### Tween Actor Location
 
+![Tween Actor Location node](../docs-assets/nodes/tween-actor-location.png)
+
 Moves an actor's world location over Duration with easing.
 
 **Good for:** a sliding door, a moving platform, a homing collectible.
@@ -59,6 +61,8 @@ class AMyDoorActor : public AActor
 
 ### Tween Actor Rotation
 
+![Tween Actor Rotation node](../docs-assets/nodes/tween-actor-rotation.png)
+
 Rotates an actor to a target FRotator.
 
 **Good for:** a turning turret, a spinning collectible, a door swinging open on its hinge.
@@ -97,6 +101,8 @@ Action->Activate();
 
 ### Tween Actor Scale
 
+![Tween Actor Scale node](../docs-assets/nodes/tween-actor-scale.png)
+
 Scales an actor to a target FVector scale.
 
 **Good for:** a growing/shrinking pickup, a "power up" scale bump, an intro scale-in for a spawned actor.
@@ -134,6 +140,8 @@ Action->Activate();
 </details>
 
 ### Tween Actor Location & Rotation
+
+![Tween Actor Location & Rotation node](../docs-assets/nodes/tween-actor-location-and-rotation.png)
 
 Moves and rotates together in one call, output as a single Transform.
 

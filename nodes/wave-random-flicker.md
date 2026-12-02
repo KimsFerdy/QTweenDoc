@@ -10,6 +10,8 @@ A random walk that keeps drifting back to a resting value, with the odd sudden c
 
 ### Tween Wave Float
 
+![Tween Wave Float node](../docs-assets/nodes/tween-wave-float.png)
+
 Mean-reverting random walk between a From/To range around a Base value, with a StabilityChance and an OnCrash event.
 
 **Good for:** a stock/crypto price ticker, a market-sim minigame, a "system stability" HUD readout that wanders and occasionally spikes.
@@ -60,6 +62,8 @@ void AMyActor::StartWaveFloatTween()
 </details>
 
 ### Tween Wave Integer
+
+![Tween Wave Integer node](../docs-assets/nodes/tween-wave-integer.png)
 
 Same wander, integer output.
 
@@ -118,6 +122,8 @@ Plain jitter between From and To. No drift back, no crash.
 
 ### Tween Random Float
 
+![Tween Random Float node](../docs-assets/nodes/tween-random-float.png)
+
 Plain jittering value between From/To - no mean-reversion, no crash event, just noise.
 
 **Good for:** ambient jitter for a procedural animation, noise feeding a shader parameter, a Geiger-counter-style flicker value.
@@ -160,6 +166,8 @@ void AMyActor::StartRandomFloatTween()
 </details>
 
 ### Tween Random Integer
+
+![Tween Random Integer node](../docs-assets/nodes/tween-random-integer.png)
 
 Same, integer.
 
@@ -210,6 +218,8 @@ Snaps between levels at random moments and sometimes cuts out completely. Made f
 
 ### Tween Flicker Float
 
+![Tween Flicker Float node](../docs-assets/nodes/tween-flicker-float.png)
+
 Discrete, dropout-capable multiplier flicker - random step intervals, occasional full dropouts to black, not a smooth curve.
 
 **Good for:** a dying light bulb, a broken neon sign, a "signal lost" glitching HUD element.
@@ -250,6 +260,8 @@ Action->Activate();
 </details>
 
 ### Tween Flicker Integer
+
+![Tween Flicker Integer node](../docs-assets/nodes/tween-flicker-integer.png)
 
 Same stutter, snapped to whole numbers.
 
@@ -292,6 +304,8 @@ Action->Activate();
 
 ### Tween Flicker Vector
 
+![Tween Flicker Vector node](../docs-assets/nodes/tween-flicker-vector.png)
+
 Three fully independent flicker channels (X/Y/Z), each on its own random schedule.
 
 **Good for:** a glitching 3D position offset, a malfunctioning drone's jittery hover, a corrupted VFX spawn point.
@@ -333,6 +347,8 @@ Action->Activate();
 
 ### Tween Flicker Vector2D
 
+![Tween Flicker Vector2D node](../docs-assets/nodes/tween-flicker-vector2d.png)
+
 Same, two independent channels (X/Y).
 
 **Good for:** a glitching UI icon position, a broken screen-space marker.
@@ -373,6 +389,8 @@ Action->Activate();
 </details>
 
 ### Tween Flicker Color
+
+![Tween Flicker Color node](../docs-assets/nodes/tween-flicker-color.png)
 
 Four independent flicker channels (R/G/B/A).
 

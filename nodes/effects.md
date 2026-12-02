@@ -10,6 +10,8 @@ Each effect comes in Actor, Widget and Component versions. They start from where
 
 ### Shake Actor
 
+![Shake Actor node](../docs-assets/nodes/shake-actor.png)
+
 Positional shake - FVector Amplitude + Frequency, decaying over Duration via the ease.
 
 **Good for:** a camera shake on explosion, a hit-reaction shake on an enemy, a rumbling environment prop.
@@ -45,6 +47,8 @@ Action->Activate();
 </details>
 
 ### Shake Widget
+
+![Shake Widget node](../docs-assets/nodes/shake-widget.png)
 
 Positional shake for a UMG widget.
 
@@ -82,6 +86,8 @@ Action->Activate();
 
 ### Shake Component
 
+![Shake Component node](../docs-assets/nodes/shake-component.png)
+
 Positional shake for a scene component - FVector Amplitude + Frequency, decaying over Duration via the ease.
 
 **Good for:** weapon recoil kick on a first-person gun mesh, a camera component shake that doesn't move the actor's root, a turret barrel rattling after a hit.
@@ -118,6 +124,8 @@ Action->Activate();
 
 ### Shake Actor Rotation
 
+![Shake Actor Rotation node](../docs-assets/nodes/shake-actor-rotation.png)
+
 Angular shake - FRotator amplitude, same decay model as Shake Actor.
 
 **Good for:** a camera that visibly wobbles from a nearby explosion, a stunned enemy's head-wobble.
@@ -153,6 +161,8 @@ Action->Activate();
 </details>
 
 ### Shake Widget Rotation
+
+![Shake Widget Rotation node](../docs-assets/nodes/shake-widget-rotation.png)
 
 Angular shake for a widget.
 
@@ -230,6 +240,8 @@ Action->Activate();
 
 ### Punch Actor
 
+![Punch Actor node](../docs-assets/nodes/punch-actor.png)
+
 Elastic offset-and-return via EaseOutElastic - the classic "punch" effect.
 
 **Good for:** a hit-reaction knockback, a 3D prop bouncing on interaction.
@@ -300,6 +312,8 @@ Action->Activate();
 
 ### Punch Component
 
+![Punch Component node](../docs-assets/nodes/punch-component.png)
+
 Elastic offset-and-return via EaseOutElastic on a scene component - the classic "punch" effect, component-scoped.
 
 **Good for:** weapon muzzle kick on every shot, a turret barrel punch on impact, a component-level hit reaction that doesn't yank the whole actor.
@@ -339,6 +353,8 @@ Action->Activate();
 
 ### Pop Actor
 
+![Pop Actor node](../docs-assets/nodes/pop-actor.png)
+
 Scales up then back down through a peak multiplier - a snappy uniform pop.
 
 **Good for:** a pickup collect feedback, a spawn-in pop for an enemy or prop.
@@ -374,6 +390,8 @@ Action->Activate();
 
 ### Pop Widget
 
+![Pop Widget node](../docs-assets/nodes/pop-widget.png)
+
 Same, for widgets.
 
 **Good for:** an achievement icon popping in, a notification badge that pops when a count increments.
@@ -408,6 +426,8 @@ Action->Activate();
 </details>
 
 ### Pop Component
+
+![Pop Component node](../docs-assets/nodes/pop-component.png)
 
 The component version of **Pop Actor**. Same pins, but it animates one component relative to its parent instead of the whole actor.
 
@@ -448,6 +468,8 @@ Action->Activate();
 
 ### Pulse Actor
 
+![Pulse Actor node](../docs-assets/nodes/pulse-actor.png)
+
 Looping gentle scale oscillation.
 
 **Good for:** a glowing interactable prop breathing in and out, an idle "look at me" cue on a quest marker.
@@ -487,6 +509,8 @@ Action->Activate();
 
 ### Pulse Widget
 
+![Pulse Widget node](../docs-assets/nodes/pulse-widget.png)
+
 Same, for widgets.
 
 **Good for:** a pulsing "new" badge, a breathing call-to-action button.
@@ -525,6 +549,8 @@ Action->Activate();
 </details>
 
 ### Pulse Component
+
+![Pulse Component node](../docs-assets/nodes/pulse-component.png)
 
 The component version of **Pulse Actor**. Same pins, but it animates one component relative to its parent instead of the whole actor.
 

@@ -10,6 +10,8 @@ These move things along a shape instead of a straight line. Most have Actor, Com
 
 ### Tween Actor Location (Bezier)
 
+![Tween Actor Location (Bezier) node](../docs-assets/nodes/tween-actor-location-bezier.png)
+
 Cubic-Bezier curved move via two control-point offsets, with optional bLookAtDirection to face the direction of travel.
 
 **Good for:** a lobbed grenade throw, a homing missile that visibly curves, a swooping cutscene camera move.
@@ -69,6 +71,8 @@ class AGrenadeActor : public AActor
 
 ### Tween Component Relative Location (Bezier)
 
+![Tween Component Relative Location (Bezier) node](../docs-assets/nodes/tween-component-relative-location-bezier.png)
+
 The component version of **Tween Actor Location (Bezier)**. Same pins, but it animates one component relative to its parent instead of the whole actor.
 
 **Good for:** a lobbed grenade throw, a homing missile that visibly curves, a swooping cutscene camera move.
@@ -95,6 +99,8 @@ Outputs: **On Started**, **On Update**, **On Complete**, **On Loop**. Each one g
 * **On Loop** fires at the end of each loop except the last one.
 
 ### Tween Widget Position (Bezier)
+
+![Tween Widget Position (Bezier) node](../docs-assets/nodes/tween-widget-position-bezier.png)
 
 Same curve, 2D, for UMG.
 
@@ -146,6 +152,8 @@ Action->Activate();
 
 ### Tween Follow Spline Actor
 
+![Tween Follow Spline Actor node](../docs-assets/nodes/tween-follow-spline-actor.png)
+
 Moves an actor along a USplineComponent between a StartDistance and EndDistance (EndDistance = -1 means "ride the whole spline"), with optional bOrientToSpline to face travel direction.
 
 **Good for:** a cutscene camera flythrough, a patrolling enemy on a fixed rail, a cable-car/minecart ride along an authored path.
@@ -195,6 +203,8 @@ Action->Activate();
 
 ### Tween Follow Spline Component
 
+![Tween Follow Spline Component node](../docs-assets/nodes/tween-follow-spline-component.png)
+
 The component version of **Tween Follow Spline Actor**. Same pins, but it animates one component relative to its parent instead of the whole actor.
 
 **Good for:** a cutscene camera flythrough, a patrolling enemy on a fixed rail, a cable-car/minecart ride along an authored path.
@@ -224,6 +234,8 @@ Outputs: **On Started**, **On Update**, **On Complete**, **On Loop**. Each one g
 ![Orbit](../docs-assets/path-orbit.gif)
 
 ### Tween Orbit Actor
+
+![Tween Orbit Actor node](../docs-assets/nodes/tween-orbit-actor.png)
 
 Circles an actor around a pivot point - or a live PivotActor that keeps updating - with adjustable radius-in/radius-out, arc angle, axis, and an optional Wobble for a non-perfect-circle orbit.
 
@@ -276,6 +288,8 @@ Action->Activate();
 
 ### Tween Orbit Component
 
+![Tween Orbit Component node](../docs-assets/nodes/tween-orbit-component.png)
+
 The component version of **Tween Orbit Actor**. Same pins, but it animates one component relative to its parent instead of the whole actor.
 
 **Good for:** an RPG's orbiting stat icon around a portrait, a satellite circling a planet prop, a magic-circle VFX ring of orbiting motes.
@@ -304,6 +318,8 @@ Outputs: **On Started**, **On Update**, **On Complete**, **On Loop**. Each one g
 * **On Loop** fires at the end of each loop except the last one.
 
 ### Tween Orbit Widget
+
+![Tween Orbit Widget node](../docs-assets/nodes/tween-orbit-widget.png)
 
 Same orbital math, for UMG.
 
@@ -353,6 +369,8 @@ Action->Activate();
 </details>
 
 ### Tween Orbit Vector
+
+![Tween Orbit Vector node](../docs-assets/nodes/tween-orbit-vector.png)
 
 Same math, pure value output - with an explicit StartAngleDegrees pin since there's no actor position to derive a start angle from.
 
@@ -407,6 +425,8 @@ Action->Activate();
 
 ### Tween Spiral To Actor
 
+![Tween Spiral To Actor node](../docs-assets/nodes/tween-spiral-to-actor.png)
+
 Corkscrews from the actor's current position to a destination - or a live ToActor - with a decaying radius on its own separate RadiusEase, so the spiral visibly tightens as it lands.
 
 **Good for:** a portal-suck vortex effect, a homing magic projectile that spirals into its target, a "sucked into a black hole" death effect.
@@ -456,6 +476,8 @@ Action->Activate();
 
 ### Tween Spiral To Component
 
+![Tween Spiral To Component node](../docs-assets/nodes/tween-spiral-to-component.png)
+
 The component version of **Tween Spiral To Actor**. Same pins, but it animates one component relative to its parent instead of the whole actor.
 
 **Good for:** a portal-suck vortex effect, a homing magic projectile that spirals into its target, a "sucked into a black hole" death effect.
@@ -487,6 +509,8 @@ Outputs: **On Started**, **On Update**, **On Complete**, **On Loop**. Each one g
 ![Magnet Pull](../docs-assets/path-magnet.gif)
 
 ### Tween Magnet Pull Actor
+
+![Tween Magnet Pull Actor node](../docs-assets/nodes/tween-magnet-pull-actor.png)
 
 Moves toward a destination while getting pulled sideways toward a separate AttractorLocation - or a live AttractorActor - with distance-decaying pull via FalloffSharpness and Damping.
 
@@ -537,6 +561,8 @@ Action->Activate();
 
 ### Tween Magnet Pull Component
 
+![Tween Magnet Pull Component node](../docs-assets/nodes/tween-magnet-pull-component.png)
+
 The component version of **Tween Magnet Pull Actor**. Same pins, but it animates one component relative to its parent instead of the whole actor.
 
 **Good for:** a coin/pickup that visibly gets sucked toward the player from off to the side, a "magnetic loot" gathering effect.
@@ -564,6 +590,8 @@ Outputs: **On Started**, **On Update**, **On Complete**, **On Loop**. Each one g
 * **On Loop** fires at the end of each loop except the last one.
 
 ### Tween Magnet Pull Widget
+
+![Tween Magnet Pull Widget node](../docs-assets/nodes/tween-magnet-pull-widget.png)
 
 Same magnetic-curve math, for UMG.
 
@@ -616,6 +644,8 @@ Action->Activate();
 ![Ricochet](../docs-assets/path-ricochet.gif)
 
 ### Tween Ricochet Actor
+
+![Tween Ricochet Actor node](../docs-assets/nodes/tween-ricochet-actor.png)
 
 Bounces an actor off a plane BounceCount times with decaying BounceHeight via Restitution, plus an optional bSpinOnBounce kick and a per-bounce OnBounce event.
 
@@ -674,6 +704,8 @@ Action->Activate();
 </details>
 
 ### Tween Ricochet Component
+
+![Tween Ricochet Component node](../docs-assets/nodes/tween-ricochet-component.png)
 
 The component version of **Tween Ricochet Actor**. Same pins, but it animates one component relative to its parent instead of the whole actor.
 
