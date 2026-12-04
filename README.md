@@ -25,6 +25,8 @@ QuickTween is 66 nodes that each do one animation in one node. Fade a widget, sl
 
 Full list: [All Nodes](reference/all-nodes.md).
 
+**Free or Pro?** Every node picture carries a badge. **FREE** nodes come with **QuickTween Lite**, the free edition. **PREMIUM** nodes need the full **QuickTween**. Lite and the full version use the same node names, so when you upgrade, your Blueprints keep working. Remove Lite first, the two can't be installed side by side.
+
 ## How It Works
 
 * **One node, one animation.** No setup, no tween object to create first.

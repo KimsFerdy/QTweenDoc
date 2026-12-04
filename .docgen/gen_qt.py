@@ -249,14 +249,19 @@ for section, slugs in C.SUMMARY:
     summary += ['## ' + section, ''] + ['* [{}]({}.md)'.format(PAGES[s]['title'], s) for s in slugs] + ['']
 open(os.path.join(OUT, 'SUMMARY.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(summary))
 
+FREE = {l.strip() for l in open(os.path.join(PLUGIN, 'Lite', 'FreeNodes.txt'), encoding='utf-8') if l.strip() and not l.startswith('#')}
+BADGE = '<img src="../docs-assets/badges/{0}.png" height="22" alt="{1}">'
 idx = ['# All Nodes', '', 'Every QuickTween node. Right-click in any Blueprint graph and type the name, or browse the **QuickTween** category.', '',
-       '| Node | Page | What it does |', '| --- | --- | --- |']
+       '{} nodes are in the free **QuickTween Lite**. {} nodes need **QuickTween**. The Control functions (Stop, Pause, Resume...) are in both.'.format(
+           BADGE.format('free', 'Free'), BADGE.format('pro', 'Pro')), '',
+       '| Node | Edition | Page | What it does |', '| --- | --- | --- | --- |']
 for section, slugs in C.SUMMARY:
     for s in slugs:
         for fam in PAGES[s].get('families', []):
             for n in fam['nodes']:
                 desc = NODELIST.get(norm(n), {}).get('desc', '')
-                idx.append('| {} | [{}](../{}.md) | {} |'.format(n, PAGES[s]['title'], s, desc))
+                ed = BADGE.format('free', 'Free') if NODES[n][0][1:] in FREE else BADGE.format('pro', 'Pro')
+                idx.append('| {} | {} | [{}](../{}.md) | {} |'.format(n, ed, PAGES[s]['title'], s, desc))
 open(os.path.join(OUT, 'reference', 'all-nodes.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(idx) + '\n')
 
 gif = ['# Media the QuickTween doc pages expect', '',

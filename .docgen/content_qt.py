@@ -136,7 +136,9 @@ QuickTween is 66 nodes that each do one animation in one node. Fade a widget, sl
 | [Materials](nodes/materials.md) | Scalar and vector material parameters |
 | [Control](nodes/control.md) | Stop, pause, resume, check progress |
 
-Full list: [All Nodes](reference/all-nodes.md).'''),
+Full list: [All Nodes](reference/all-nodes.md).
+
+**Free or Pro?** Every node picture carries a badge. **FREE** nodes come with **QuickTween Lite**, the free edition. **PREMIUM** nodes need the full **QuickTween**. Lite and the full version use the same node names, so when you upgrade, your Blueprints keep working. Remove Lite first, the two can't be installed side by side.'''),
 ('How It Works', '''* **One node, one animation.** No setup, no tween object to create first.
 * **Every node has the same pins.** To, Duration, Ease, Delay. Learn one node and you know all of them.
 * **30 eases built in.** Pick from a dropdown, no curve assets.
